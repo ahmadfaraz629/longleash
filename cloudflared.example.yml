@@ -1,0 +1,8 @@
+# A fixed address for ChatGPT, using a named Cloudflare tunnel (README, "A stable URL").
+# Copy this file to cloudflared.yml and fill in the three <...> parts. Git ignores cloudflared.yml.
+tunnel: <tunnel id>
+credentials-file: /Users/<you>/.cloudflared/<tunnel id>.json
+ingress:
+  - hostname: longleash.<your domain>
+    service: http://127.0.0.1:8765
+  - service: http_status:404

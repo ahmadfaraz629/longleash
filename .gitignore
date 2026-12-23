@@ -1,0 +1,16 @@
+# Private: never commit these
+.token
+.chatgpt-url
+.claude-oauth-token
+settings.env
+cloudflared.yml
+data/
+releases/
+
+# Local
+.venv/
+__pycache__/
+*.pyc
+*.log
+.DS_Store
+sandbox/
