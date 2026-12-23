@@ -247,3 +247,7 @@ More detail: [How it works](docs/HOW_IT_WORKS.md) · [All settings](docs/SETTING
 - This is an independent project. It isn't made or endorsed by Anthropic or OpenAI.
 - It relies on files and behaviour of Claude Code and Claude Desktop that aren't documented, such as where sessions are stored. An update to either can break parts of it. Last tested with Claude Code 2.1.345 and Claude Desktop 19.9903.1.
 - Jobs use your Claude plan and its limits.
+
+## License
+
+[MIT](LICENSE)
